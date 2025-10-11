@@ -1,0 +1,46 @@
+{
+  "watches": [
+    {
+      "id": 1,
+      "title": "Classic Leather Watch",
+      "shortDescription": "Elegant analog watch with premium leather strap.",
+      "price": 999.99,
+      "image": "https://cdn.pixabay.com/photo/2023/11/01/01/24/best-rolex-watches-8356385_1280.jpg"
+    },
+    {
+      "id": 2,
+      "title": "Sport Chronograph Watch",
+      "shortDescription": "Durable and water-resistant sports watch with stopwatch function.",
+      "price": 179.49,
+      "image": "https://cdn.pixabay.com/photo/2016/09/08/14/52/watch-1654550_640.jpg"
+    },
+    {
+      "id": 3,
+      "title": "Minimalist Silver Watch",
+      "shortDescription": "Sleek stainless steel design with a clean, minimalist dial.",
+      "price": 149.0,
+      "image": "https://cdn.pixabay.com/photo/2016/04/30/02/53/rolex-watches-1362341_640.jpg"
+    },
+    {
+      "id": 4,
+      "title": "Smart Fitness Watch",
+      "shortDescription": "Tracks steps, heart rate, and sleep — compatible with iOS & Android.",
+      "price": 199.99,
+      "image": "https://cdn.pixabay.com/photo/2022/09/05/02/42/watch-7433126_640.jpg"
+    },
+    {
+      "id": 5,
+      "title": "Luxury Automatic Watch",
+      "shortDescription": "Self-winding automatic watch with sapphire crystal glass.",
+      "price": 349.0,
+      "image": "https://cdn.pixabay.com/photo/2017/03/20/15/13/wrist-watch-2159351_640.jpg"
+    },
+    {
+      "id": 6,
+      "title": "Digital LED Watch",
+      "shortDescription": "Modern digital display with LED backlight and alarm features.",
+      "price": 89.99,
+      "image": "https://cdn.pixabay.com/photo/2013/02/17/09/37/programmable-82455_640.jpg"
+    }
+  ]
+}
